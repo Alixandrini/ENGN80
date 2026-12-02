@@ -6,7 +6,7 @@ description: "Serviços Ecossitêmicos"
 Além da regulação microclimática e da retenção do escoamento superficial (*stormwater retention*), as florestas urbanas e áreas verdes prestam um amplo conjunto de serviços ecossistêmicos — tradicionalmente organizados segundo a classificação da Avaliação Ecossistêmica do Milênio (MEA) e do quadro **CICES** (*Common International Classification of Ecosystem Services*).
 
 Para o contexto de gestão hídrica, infraestrutura urbana e modelagem por sensoriamento remoto (como nos projetos do CNR-ITIAm/IRET), os principais serviços são:
-
+[Apresentação InVEST](servicos_ecossistemicos.pdf)
 ### 1. Serviços de Regulação e Manutenção (Foco Hídrico e Ambiental)
 
 * **Purificação da Água e Filtragem de Poluentes Difusos:** Zonas ripárias (APPs urbanas) e biovaletas interceptam sedimentos, metais pesados, óleos e nutrientes (nitrogênio e fósforo) carreados pela drenagem pluvial antes que atinjam córregos, rios e reservatórios de abastecimento.
